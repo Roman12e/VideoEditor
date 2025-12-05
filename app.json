@@ -1,0 +1,50 @@
+{
+  "expo": {
+    "name": "VideoEditor",
+    "slug": "VideoEditor",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "scheme": "videoeditor",
+    "userInterfaceStyle": "automatic",
+    "newArchEnabled": true,
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#E6F4FE"
+      },
+      "edgeToEdgeEnabled": true,
+      "predictiveBackGestureEnabled": false,
+      "package": "com.roman15e.VideoEditor"
+    },
+    "web": {
+      "output": "static"
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-splash-screen",
+        {
+          "imageWidth": 200,
+          "resizeMode": "contain",
+          "backgroundColor": "#ffffff",
+          "dark": {
+            "backgroundColor": "#000000"
+          }
+        }
+      ]
+    ],
+    "experiments": {
+      "typedRoutes": true,
+      "reactCompiler": true
+    },
+    "extra": {
+      "router": {},
+      "eas": {
+        "projectId": "085f59df-d1f1-4dfc-9e18-f82fe4f0f34e"
+      }
+    },
+    "owner": "roman15e"
+  }
+}
